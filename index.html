@@ -1,0 +1,89 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Deck HP</title><style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{height:100%}
+body{background:#14112b;color:#fff;font:600 14px system-ui,sans-serif;display:flex;flex-direction:column;gap:10px;padding:max(10px,env(safe-area-inset-top)) 10px max(10px,env(safe-area-inset-bottom))}
+nav{display:flex;gap:8px;overflow-x:auto;flex:none}
+button{font:inherit;color:#fff;border:0;border-radius:12px;background:#2c2752;padding:11px 14px;white-space:nowrap}
+nav button.on{background:#ffd84d;color:#14112b}
+#bar button{flex:1 0 auto}
+#grid{flex:1;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--s,100px),1fr));grid-auto-rows:minmax(var(--s,100px),1fr);gap:10px;align-content:start}
+#grid button{white-space:normal;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px;border-radius:18px;box-shadow:inset 0 -6px #0004,inset 0 2px #fff4;touch-action:manipulation}
+#grid i{font-style:normal;font-size:28px}
+#grid small{font-size:11px;font-weight:400}
+#grid button:active{transform:scale(.93);filter:brightness(1.35)}
+.edit #grid button{outline:3px dashed #ffd84d}
+#jog{flex:none;height:72px;border-radius:36px;display:grid;place-items:center;touch-action:none;background:repeating-linear-gradient(90deg,#fff5 0 2px,#0000 2px 14px),linear-gradient(90deg,#e5484d,#7c4ddb,#2f6fed)}
+#jog span{background:#14112b;padding:6px 14px;border-radius:20px}
+#msg{color:#ffb4a8;font-weight:400}#msg:empty{display:none}
+dialog{margin:auto;border:0;border-radius:18px;padding:18px;width:min(360px,94vw);max-height:85%;overflow:auto;background:#2c2752;color:#fff}
+dialog button{background:#4a4385}
+h2{font-size:16px;margin:8px 0}.wrap{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+label{display:block;margin-bottom:10px}input,select{display:block;width:100%;font:inherit;padding:9px;margin-top:4px;border-radius:8px;user-select:text}
+menu{display:flex;gap:8px;padding:0}
+</style></head><body>
+<nav id="tabs"></nav><div id="msg" role="status"></div><main id="grid"></main>
+<div id="jog"><span></span></div>
+<nav id="bar"><button id="pre">🎛️ Preset</button><button id="edit">✏️ Ubah</button><button id="add" hidden>➕ Baru</button><button id="size">🔍 Ukuran</button><button id="auto">Ikuti aplikasi: ya</button><button id="full">⛶ Penuh</button></nav>
+<dialog id="dlg"><label>Nama<input id="l"></label>
+<label>Shortcut (contoh: ctrl+shift+z)<input id="k" autocapitalize="off"></label>
+<label>Warna<input id="c" type="color"></label>
+<menu><button id="ok">Simpan</button><button id="del">Hapus</button><button id="no">Batal</button></menu></dialog>
+<dialog id="lib"><label>Preset untuk<select id="app"></select></label><div id="list"></div><button id="close">Selesai</button></dialog>
+<script>
+const $=id=>document.getElementById(id), token=location.hash.slice(1);
+let data=[], cur=0, editing=false, auto=true, idx=-1, last="";
+async function api(url,body){
+  const r=await fetch(url,{method:body?"POST":"GET",headers:{"X-Token":token},body:body&&JSON.stringify(body)});
+  const j=await r.json(); if(!r.ok) throw Error(j.error); return j;
+}
+const fail=e=>$("msg").textContent=e.message==="Failed to fetch"?"PC tidak terhubung. Cek program dan WiFi.":e.message;
+const send=keys=>{navigator.vibrate&&navigator.vibrate(12);api("/api/send",{keys}).then(()=>$("msg").textContent="").catch(fail)};
+const ICONS=[["putar","⏯️"],["preview","▶️"],["jeda","⏸️"],["mundur","⏪"],["maju","⏩"],["undo","↩️"],["redo","↪️"],["ripple","🧹"],["hapus","🗑️"],["razor","🔪"],["potong","✂️"],["split","✂️"],["trim","📏"],["simpan","💾"],["export","📤"],["render","🎬"],["zoom +","🔎"],["zoom -","🔍"],["brush","🖌️"],["eraser","🧽"],["teks","🔤"],["move","✋"],["tangan","✋"],["selection","👆"],["crop","🖼️"],["salin","📋"],["tempel","📌"],["duplikat","🧬"],["layer","🗂️"],["marker","🚩"],["tanda","📍"],["keyframe","🔷"],["eyedropper","💧"],["color","🎨"],["warna","🎨"],["pen","🖊️"],["wand","🪄"],["lasso","➰"],["position","🎯"],["scale","↔️"],["rotation","🔄"],["opacity","🌓"]];
+const icon=l=>(ICONS.find(a=>l.toLowerCase().includes(a[0]))||[0,"⚡"])[1];
+let presets={};
+const el=(tag,text,fn)=>{const e=document.createElement(tag);e.textContent=text;if(fn)e.onclick=fn;return e};
+function library(){
+  const sets=presets[$("app").value];
+  const wrap=nodes=>{const d=el("div","");d.className="wrap";d.append(...nodes);return d};
+  const uniq=new Map(Object.values(sets).flat().map(t=>[t.label+t.keys,t]));
+  $("list").replaceChildren(el("h2","Ganti isi tab "+data[cur].name),
+    wrap(Object.keys(sets).map(n=>el("button",n,()=>{if(!confirm("Ganti semua tombol tab ini dengan preset "+n+"?"))return;data[cur].buttons=structuredClone(sets[n]);$("lib").close();save()}))),
+    el("h2","Atau tambah satu tombol"),
+    wrap([...uniq.values()].map(t=>{const b=el("button",icon(t.label)+" "+t.label,()=>{data[cur].buttons.push({...t});b.textContent="✓ "+t.label;save()});b.style.background=t.color;return b})));
+}
+$("pre").onclick=async()=>{try{presets=await api("/api/presets")}catch(e){return fail(e)}
+  $("app").replaceChildren(...Object.keys(presets).map(n=>el("option",n)));
+  $("app").value=presets[data[cur].name]?data[cur].name:"Umum";library();$("lib").showModal()};
+$("app").onchange=library;
+$("close").onclick=()=>$("lib").close();
+const SIZES=["80px","100px","135px"];let size=1;
+try{size=+(localStorage.getItem("size")??1)}catch(e){}
+const resize=()=>$("grid").style.setProperty("--s",SIZES[size]);
+$("size").onclick=()=>{size=(size+1)%3;resize();try{localStorage.setItem("size",size)}catch(e){}};
+resize();
+if(navigator.userAgent.includes('DeckApp'))$("full").hidden=true;
+function draw(){
+  $("tabs").replaceChildren(...data.map((p,i)=>{const b=document.createElement("button");b.textContent=p.name;b.className=i===cur?"on":"";b.onclick=()=>{cur=i;draw()};return b}));
+  $("grid").replaceChildren(...data[cur].buttons.map((t,i)=>{const b=document.createElement("button");const i_=document.createElement("i"),n=document.createElement("span"),k=document.createElement("small");i_.textContent=icon(t.label);n.textContent=t.label;k.textContent=t.keys;b.append(i_,n,k);b.style.background=t.color;b.onclick=()=>editing?open(i):send(t.keys);return b}));
+  $("jog").firstChild.textContent="◀ "+data[cur].jogLabel+" ▶";
+}
+function open(i){idx=i;const t=data[cur].buttons[i]||{label:"",keys:"",color:"#3f5a9e"};$("l").value=t.label;$("k").value=t.keys;$("c").value=t.color;$("del").hidden=i<0;$("dlg").showModal()}
+const save=()=>{$("dlg").open&&$("dlg").close();draw();api("/api/profiles",data).catch(fail)};
+$("ok").onclick=()=>{const t={label:$("l").value.trim(),keys:$("k").value.trim().toLowerCase(),color:$("c").value};if(!t.label||!t.keys)return;const b=data[cur].buttons;idx<0?b.push(t):b[idx]=t;save()};
+$("del").onclick=()=>{data[cur].buttons.splice(idx,1);save()};
+$("no").onclick=()=>$("dlg").close();
+$("add").onclick=()=>open(-1);
+$("edit").onclick=()=>{editing=!editing;document.body.classList.toggle("edit",editing);$("add").hidden=!editing;$("edit").textContent=editing?"✅ Selesai":"✏️ Ubah"};
+$("auto").onclick=()=>{auto=!auto;last="";$("auto").textContent="Ikuti aplikasi: "+(auto?"ya":"tidak")};
+$("full").onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();
+let x=0,busy=false;
+$("jog").onpointerdown=e=>{x=e.clientX;$("jog").setPointerCapture(e.pointerId)};
+$("jog").onpointermove=e=>{if(!e.buttons||busy)return;const d=e.clientX-x;if(Math.abs(d)<18)return;x=e.clientX;busy=true;
+  api("/api/send",{keys:data[cur].jog[d>0?1:0]}).catch(fail).finally(()=>busy=false)};
+setInterval(async()=>{if(!auto||editing||!data.length||document.hidden)return;try{
+  const {process:p}=await api("/api/active");if(p===last)return;last=p;
+  const i=data.findIndex(a=>a.match.some(m=>p.includes(m)));if(i>=0&&i!==cur){cur=i;draw()}}catch(e){fail(e)}},1500);
+api("/api/profiles").then(d=>{data=d;draw()}).catch(fail);
+</script></body></html>

@@ -1,0 +1,11 @@
+DECK HP v1.4 (program PC; APK tetap v1.2)
+
+PC: pasang Python 3 (centang "Add python.exe to PATH"), klik dua kali JALANKAN.bat,
+izinkan Firewall untuk jaringan Private.
+HP: pasang DeckHP-v1.2.apk, isi Alamat PC dan Kode yang tampil di PC.
+Tombol Back di HP membuka lagi layar sambungan.
+
+Preset: tombol "Preset", pilih aplikasi, lalu pilih kategori.
+Shortcut adalah bawaan Windows, bisa berbeda antar versi; ubah lewat "Ubah".
+Jika aplikasi editing berjalan sebagai Administrator, jalankan juga
+JALANKAN.bat sebagai Administrator.

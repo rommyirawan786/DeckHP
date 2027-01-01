@@ -1,0 +1,3743 @@
+{
+ "Premiere": {
+  "Lengkap": [
+   {
+    "label": "Putar/Jeda",
+    "keys": "space",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Razor",
+    "keys": "c",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Selection",
+    "keys": "v",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Potong di playhead",
+    "keys": "ctrl+k",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Trim awal",
+    "keys": "q",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Trim akhir",
+    "keys": "w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Ripple delete",
+    "keys": "shift+delete",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Mundur",
+    "keys": "j",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Jeda",
+    "keys": "k",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Maju",
+    "keys": "l",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Frame mundur",
+    "keys": "left",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Frame maju",
+    "keys": "right",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Klip sebelumnya",
+    "keys": "up",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Klip berikutnya",
+    "keys": "down",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Awal",
+    "keys": "home",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Akhir",
+    "keys": "end",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tanda In",
+    "keys": "i",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tanda Out",
+    "keys": "o",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Hapus In Out",
+    "keys": "ctrl+shift+x",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Marker",
+    "keys": "m",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Marker berikutnya",
+    "keys": "shift+m",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Zoom +",
+    "keys": "=",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Zoom -",
+    "keys": "-",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Zoom seluruh",
+    "keys": "\\",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Panel penuh",
+    "keys": "`",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Project baru",
+    "keys": "ctrl+alt+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Buka",
+    "keys": "ctrl+o",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Simpan sebagai",
+    "keys": "ctrl+shift+s",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Import",
+    "keys": "ctrl+i",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Export media",
+    "keys": "ctrl+m",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Sequence baru",
+    "keys": "ctrl+n",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Bin baru",
+    "keys": "ctrl+/",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Potong",
+    "keys": "ctrl+x",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Salin",
+    "keys": "ctrl+c",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Tempel",
+    "keys": "ctrl+v",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Hapus",
+    "keys": "delete",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Duplikat",
+    "keys": "ctrl+shift+/",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Deselect",
+    "keys": "ctrl+shift+a",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tempel insert",
+    "keys": "ctrl+shift+v",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tempel atribut",
+    "keys": "ctrl+alt+v",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Track select maju",
+    "keys": "a",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Track select mundur",
+    "keys": "shift+a",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Ripple edit",
+    "keys": "b",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Rolling edit",
+    "keys": "n",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Rate stretch",
+    "keys": "r",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Slip",
+    "keys": "y",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Slide",
+    "keys": "u",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Pen",
+    "keys": "p",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Hand",
+    "keys": "h",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Zoom tool",
+    "keys": "z",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Teks",
+    "keys": "t",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Potong semua track",
+    "keys": "ctrl+shift+k",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Extend edit",
+    "keys": "e",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Transisi video",
+    "keys": "ctrl+d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Transisi audio",
+    "keys": "ctrl+shift+d",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Link klip",
+    "keys": "ctrl+l",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Group",
+    "keys": "ctrl+g",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Ungroup",
+    "keys": "ctrl+shift+g",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Durasi",
+    "keys": "ctrl+r",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Enable klip",
+    "keys": "shift+e",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Audio gain",
+    "keys": "g",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Snap",
+    "keys": "s",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Insert",
+    "keys": ",",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Overwrite",
+    "keys": ".",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Lift",
+    "keys": ";",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Extract",
+    "keys": "'",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Match frame",
+    "keys": "f",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Reverse match",
+    "keys": "shift+r",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tandai klip",
+    "keys": "x",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tandai seleksi",
+    "keys": "/",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Ke In",
+    "keys": "shift+i",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Ke Out",
+    "keys": "shift+o",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Hapus In",
+    "keys": "ctrl+shift+i",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Hapus Out",
+    "keys": "ctrl+shift+o",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Marker sebelum",
+    "keys": "ctrl+shift+m",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Hapus marker",
+    "keys": "ctrl+alt+m",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Nest/Subclip",
+    "keys": "ctrl+u",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Source panel",
+    "keys": "shift+2",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Timeline panel",
+    "keys": "shift+3",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Program panel",
+    "keys": "shift+4",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Effect controls",
+    "keys": "shift+5",
+    "color": "#7c4ddb"
+   }
+  ],
+  "Potong cepat": [
+   {
+    "label": "Putar/Jeda",
+    "keys": "space",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Razor",
+    "keys": "c",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Selection",
+    "keys": "v",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Potong di playhead",
+    "keys": "ctrl+k",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Trim awal",
+    "keys": "q",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Trim akhir",
+    "keys": "w",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Ripple delete",
+    "keys": "shift+delete",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#e5484d"
+   }
+  ],
+  "Navigasi": [
+   {
+    "label": "Putar/Jeda",
+    "keys": "space",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Mundur",
+    "keys": "j",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Jeda",
+    "keys": "k",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Maju",
+    "keys": "l",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Frame mundur",
+    "keys": "left",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Frame maju",
+    "keys": "right",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Klip sebelumnya",
+    "keys": "up",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Klip berikutnya",
+    "keys": "down",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Awal",
+    "keys": "home",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Akhir",
+    "keys": "end",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tanda In",
+    "keys": "i",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tanda Out",
+    "keys": "o",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Hapus In Out",
+    "keys": "ctrl+shift+x",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Marker",
+    "keys": "m",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Marker berikutnya",
+    "keys": "shift+m",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Zoom +",
+    "keys": "=",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Zoom -",
+    "keys": "-",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Zoom seluruh",
+    "keys": "\\",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Panel penuh",
+    "keys": "`",
+    "color": "#a87b00"
+   }
+  ],
+  "File": [
+   {
+    "label": "Project baru",
+    "keys": "ctrl+alt+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Buka",
+    "keys": "ctrl+o",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Simpan sebagai",
+    "keys": "ctrl+shift+s",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Import",
+    "keys": "ctrl+i",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Export media",
+    "keys": "ctrl+m",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Sequence baru",
+    "keys": "ctrl+n",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Bin baru",
+    "keys": "ctrl+/",
+    "color": "#d23c8a"
+   }
+  ],
+  "Edit": [
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Potong",
+    "keys": "ctrl+x",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Salin",
+    "keys": "ctrl+c",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Tempel",
+    "keys": "ctrl+v",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Hapus",
+    "keys": "delete",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Ripple delete",
+    "keys": "shift+delete",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Duplikat",
+    "keys": "ctrl+shift+/",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Deselect",
+    "keys": "ctrl+shift+a",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tempel insert",
+    "keys": "ctrl+shift+v",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tempel atribut",
+    "keys": "ctrl+alt+v",
+    "color": "#2f8f4e"
+   }
+  ],
+  "Tool": [
+   {
+    "label": "Selection",
+    "keys": "v",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Track select maju",
+    "keys": "a",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Track select mundur",
+    "keys": "shift+a",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Ripple edit",
+    "keys": "b",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Rolling edit",
+    "keys": "n",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Rate stretch",
+    "keys": "r",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Razor",
+    "keys": "c",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Slip",
+    "keys": "y",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Slide",
+    "keys": "u",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Pen",
+    "keys": "p",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Hand",
+    "keys": "h",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Zoom tool",
+    "keys": "z",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Teks",
+    "keys": "t",
+    "color": "#0f8a8a"
+   }
+  ],
+  "Timeline": [
+   {
+    "label": "Potong di playhead",
+    "keys": "ctrl+k",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Potong semua track",
+    "keys": "ctrl+shift+k",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Trim awal",
+    "keys": "q",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Trim akhir",
+    "keys": "w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Extend edit",
+    "keys": "e",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Transisi video",
+    "keys": "ctrl+d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Transisi audio",
+    "keys": "ctrl+shift+d",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Link klip",
+    "keys": "ctrl+l",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Group",
+    "keys": "ctrl+g",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Ungroup",
+    "keys": "ctrl+shift+g",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Durasi",
+    "keys": "ctrl+r",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Enable klip",
+    "keys": "shift+e",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Audio gain",
+    "keys": "g",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Snap",
+    "keys": "s",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Insert",
+    "keys": ",",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Overwrite",
+    "keys": ".",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Lift",
+    "keys": ";",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Extract",
+    "keys": "'",
+    "color": "#a87b00"
+   }
+  ],
+  "Lanjutan": [
+   {
+    "label": "Match frame",
+    "keys": "f",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Reverse match",
+    "keys": "shift+r",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tandai klip",
+    "keys": "x",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tandai seleksi",
+    "keys": "/",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Ke In",
+    "keys": "shift+i",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Ke Out",
+    "keys": "shift+o",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Hapus In",
+    "keys": "ctrl+shift+i",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Hapus Out",
+    "keys": "ctrl+shift+o",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Marker sebelum",
+    "keys": "ctrl+shift+m",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Hapus marker",
+    "keys": "ctrl+alt+m",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Nest/Subclip",
+    "keys": "ctrl+u",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Source panel",
+    "keys": "shift+2",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Timeline panel",
+    "keys": "shift+3",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Program panel",
+    "keys": "shift+4",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Effect controls",
+    "keys": "shift+5",
+    "color": "#7c4ddb"
+   }
+  ]
+ },
+ "CapCut": {
+  "Lengkap": [
+   {
+    "label": "Split",
+    "keys": "ctrl+b",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Split semua track",
+    "keys": "ctrl+shift+b",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Hapus kiri",
+    "keys": "q",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Hapus kanan",
+    "keys": "w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Hapus",
+    "keys": "delete",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Hapus dan rapatkan",
+    "keys": "ctrl+shift+d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Duplikat",
+    "keys": "ctrl+d",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Mode split",
+    "keys": "b",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Mode pilih",
+    "keys": "a",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Putar/Jeda",
+    "keys": "space",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Mundur",
+    "keys": "j",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Jeda",
+    "keys": "k",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Maju",
+    "keys": "l",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Frame mundur",
+    "keys": "left",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Frame maju",
+    "keys": "right",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "5 frame mundur",
+    "keys": "shift+left",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "5 frame maju",
+    "keys": "shift+right",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Awal",
+    "keys": "home",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Akhir",
+    "keys": "end",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tanda In",
+    "keys": "i",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tanda Out",
+    "keys": "o",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Zoom +",
+    "keys": "ctrl+=",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Zoom -",
+    "keys": "ctrl+-",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Pas timeline",
+    "keys": "shift+z",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Magnet utama",
+    "keys": "p",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Auto snap",
+    "keys": "n",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Link klip",
+    "keys": "`",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Tambah teks",
+    "keys": "ctrl+t",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Baris baru caption",
+    "keys": "ctrl+enter",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Panel keyframe",
+    "keys": "alt+k",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tambah keyframe",
+    "keys": "shift+alt+k",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Keyframe sebelum",
+    "keys": "alt+j",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Keyframe berikut",
+    "keys": "alt+l",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Mute",
+    "keys": "m",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Ekstrak audio",
+    "keys": "ctrl+shift+s",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Speed",
+    "keys": "ctrl+r",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Rotate 90",
+    "keys": "r",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Crop",
+    "keys": "ctrl+shift+c",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Import",
+    "keys": "ctrl+i",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Export",
+    "keys": "ctrl+e",
+    "color": "#2f8f4e"
+   }
+  ],
+  "Potong": [
+   {
+    "label": "Split",
+    "keys": "ctrl+b",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Split semua track",
+    "keys": "ctrl+shift+b",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Hapus kiri",
+    "keys": "q",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Hapus kanan",
+    "keys": "w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Hapus",
+    "keys": "delete",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Hapus dan rapatkan",
+    "keys": "ctrl+shift+d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Duplikat",
+    "keys": "ctrl+d",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Mode split",
+    "keys": "b",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Mode pilih",
+    "keys": "a",
+    "color": "#e5484d"
+   }
+  ],
+  "Navigasi": [
+   {
+    "label": "Putar/Jeda",
+    "keys": "space",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Mundur",
+    "keys": "j",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Jeda",
+    "keys": "k",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Maju",
+    "keys": "l",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Frame mundur",
+    "keys": "left",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Frame maju",
+    "keys": "right",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "5 frame mundur",
+    "keys": "shift+left",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "5 frame maju",
+    "keys": "shift+right",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Awal",
+    "keys": "home",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Akhir",
+    "keys": "end",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tanda In",
+    "keys": "i",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tanda Out",
+    "keys": "o",
+    "color": "#2f8f4e"
+   }
+  ],
+  "Timeline": [
+   {
+    "label": "Zoom +",
+    "keys": "ctrl+=",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Zoom -",
+    "keys": "ctrl+-",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Pas timeline",
+    "keys": "shift+z",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Magnet utama",
+    "keys": "p",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Auto snap",
+    "keys": "n",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Link klip",
+    "keys": "`",
+    "color": "#2f6fed"
+   }
+  ],
+  "Teks dan efek": [
+   {
+    "label": "Tambah teks",
+    "keys": "ctrl+t",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Baris baru caption",
+    "keys": "ctrl+enter",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Panel keyframe",
+    "keys": "alt+k",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tambah keyframe",
+    "keys": "shift+alt+k",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Keyframe sebelum",
+    "keys": "alt+j",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Keyframe berikut",
+    "keys": "alt+l",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Mute",
+    "keys": "m",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Ekstrak audio",
+    "keys": "ctrl+shift+s",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Speed",
+    "keys": "ctrl+r",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Rotate 90",
+    "keys": "r",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Crop",
+    "keys": "ctrl+shift+c",
+    "color": "#a87b00"
+   }
+  ],
+  "File": [
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Import",
+    "keys": "ctrl+i",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Export",
+    "keys": "ctrl+e",
+    "color": "#2f8f4e"
+   }
+  ]
+ },
+ "After Effects": {
+  "Lengkap": [
+   {
+    "label": "Anchor",
+    "keys": "a",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Position",
+    "keys": "p",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Scale",
+    "keys": "s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Rotation",
+    "keys": "r",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Opacity",
+    "keys": "t",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Keyframe",
+    "keys": "u",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Semua ubahan",
+    "keys": "u u",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Mask",
+    "keys": "m",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Feather",
+    "keys": "f",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Effect",
+    "keys": "e",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Easy ease",
+    "keys": "f9",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Easy ease in",
+    "keys": "shift+f9",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Easy ease out",
+    "keys": "ctrl+shift+f9",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Project baru",
+    "keys": "ctrl+alt+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Buka",
+    "keys": "ctrl+o",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Simpan bertahap",
+    "keys": "ctrl+alt+shift+s",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Import",
+    "keys": "ctrl+i",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Komposisi baru",
+    "keys": "ctrl+n",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Setting komposisi",
+    "keys": "ctrl+k",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Render queue",
+    "keys": "ctrl+m",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Solid baru",
+    "keys": "ctrl+y",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Null baru",
+    "keys": "ctrl+alt+shift+y",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Adjustment layer",
+    "keys": "ctrl+alt+y",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Teks baru",
+    "keys": "ctrl+alt+shift+t",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Duplikat",
+    "keys": "ctrl+d",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Split layer",
+    "keys": "ctrl+shift+d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Precompose",
+    "keys": "ctrl+shift+c",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Geser awal",
+    "keys": "[",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Geser akhir",
+    "keys": "]",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Trim awal",
+    "keys": "alt+[",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Trim akhir",
+    "keys": "alt+]",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Pindah naik",
+    "keys": "ctrl+]",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Pindah turun",
+    "keys": "ctrl+[",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Fit ke komposisi",
+    "keys": "ctrl+alt+f",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Selection",
+    "keys": "v",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Hand",
+    "keys": "h",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Zoom tool",
+    "keys": "z",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Rotate tool",
+    "keys": "w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Pan behind",
+    "keys": "y",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Bentuk",
+    "keys": "q",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Pen",
+    "keys": "g",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Teks tool",
+    "keys": "ctrl+t",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Brush",
+    "keys": "ctrl+b",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Preview",
+    "keys": "space",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Frame mundur",
+    "keys": "pageup",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Frame maju",
+    "keys": "pagedown",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Awal",
+    "keys": "home",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Akhir",
+    "keys": "end",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Awal layer",
+    "keys": "i",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Akhir layer",
+    "keys": "o",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Keyframe sebelumnya",
+    "keys": "j",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Keyframe berikutnya",
+    "keys": "k",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Awal work area",
+    "keys": "b",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Akhir work area",
+    "keys": "n",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Zoom waktu +",
+    "keys": "=",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Zoom waktu -",
+    "keys": "-",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Graph editor",
+    "keys": "shift+f3",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Potong",
+    "keys": "ctrl+x",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Salin",
+    "keys": "ctrl+c",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tempel",
+    "keys": "ctrl+v",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Deselect",
+    "keys": "ctrl+shift+a",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Rename",
+    "keys": "enter",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Kunci layer",
+    "keys": "ctrl+l",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Buka semua kunci",
+    "keys": "ctrl+shift+l",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Center anchor",
+    "keys": "ctrl+alt+home",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Tengahkan layer",
+    "keys": "ctrl+home",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Time stretch reverse",
+    "keys": "ctrl+alt+r",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Time remap",
+    "keys": "ctrl+alt+t",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Freeze frame setting",
+    "keys": "ctrl+shift+/",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Fit jendela",
+    "keys": "shift+/",
+    "color": "#a87b00"
+   }
+  ],
+  "Properti": [
+   {
+    "label": "Anchor",
+    "keys": "a",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Position",
+    "keys": "p",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Scale",
+    "keys": "s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Rotation",
+    "keys": "r",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Opacity",
+    "keys": "t",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Keyframe",
+    "keys": "u",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Semua ubahan",
+    "keys": "u u",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Mask",
+    "keys": "m",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Feather",
+    "keys": "f",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Effect",
+    "keys": "e",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Easy ease",
+    "keys": "f9",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Easy ease in",
+    "keys": "shift+f9",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Easy ease out",
+    "keys": "ctrl+shift+f9",
+    "color": "#0f8a8a"
+   }
+  ],
+  "File": [
+   {
+    "label": "Project baru",
+    "keys": "ctrl+alt+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Buka",
+    "keys": "ctrl+o",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Simpan bertahap",
+    "keys": "ctrl+alt+shift+s",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Import",
+    "keys": "ctrl+i",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Komposisi baru",
+    "keys": "ctrl+n",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Setting komposisi",
+    "keys": "ctrl+k",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Render queue",
+    "keys": "ctrl+m",
+    "color": "#d23c8a"
+   }
+  ],
+  "Layer": [
+   {
+    "label": "Solid baru",
+    "keys": "ctrl+y",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Null baru",
+    "keys": "ctrl+alt+shift+y",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Adjustment layer",
+    "keys": "ctrl+alt+y",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Teks baru",
+    "keys": "ctrl+alt+shift+t",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Duplikat",
+    "keys": "ctrl+d",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Split layer",
+    "keys": "ctrl+shift+d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Precompose",
+    "keys": "ctrl+shift+c",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Geser awal",
+    "keys": "[",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Geser akhir",
+    "keys": "]",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Trim awal",
+    "keys": "alt+[",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Trim akhir",
+    "keys": "alt+]",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Pindah naik",
+    "keys": "ctrl+]",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Pindah turun",
+    "keys": "ctrl+[",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Fit ke komposisi",
+    "keys": "ctrl+alt+f",
+    "color": "#2f6fed"
+   }
+  ],
+  "Tool": [
+   {
+    "label": "Selection",
+    "keys": "v",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Hand",
+    "keys": "h",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Zoom tool",
+    "keys": "z",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Rotate tool",
+    "keys": "w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Pan behind",
+    "keys": "y",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Bentuk",
+    "keys": "q",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Pen",
+    "keys": "g",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Teks tool",
+    "keys": "ctrl+t",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Brush",
+    "keys": "ctrl+b",
+    "color": "#e5484d"
+   }
+  ],
+  "Navigasi": [
+   {
+    "label": "Preview",
+    "keys": "space",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Frame mundur",
+    "keys": "pageup",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Frame maju",
+    "keys": "pagedown",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Awal",
+    "keys": "home",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Akhir",
+    "keys": "end",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Awal layer",
+    "keys": "i",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Akhir layer",
+    "keys": "o",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Keyframe sebelumnya",
+    "keys": "j",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Keyframe berikutnya",
+    "keys": "k",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Awal work area",
+    "keys": "b",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Akhir work area",
+    "keys": "n",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Zoom waktu +",
+    "keys": "=",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Zoom waktu -",
+    "keys": "-",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Graph editor",
+    "keys": "shift+f3",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Potong",
+    "keys": "ctrl+x",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Salin",
+    "keys": "ctrl+c",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tempel",
+    "keys": "ctrl+v",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#2f8f4e"
+   }
+  ],
+  "Lanjutan": [
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Deselect",
+    "keys": "ctrl+shift+a",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Rename",
+    "keys": "enter",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Kunci layer",
+    "keys": "ctrl+l",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Buka semua kunci",
+    "keys": "ctrl+shift+l",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Center anchor",
+    "keys": "ctrl+alt+home",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Tengahkan layer",
+    "keys": "ctrl+home",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Time stretch reverse",
+    "keys": "ctrl+alt+r",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Time remap",
+    "keys": "ctrl+alt+t",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Freeze frame setting",
+    "keys": "ctrl+shift+/",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Fit jendela",
+    "keys": "shift+/",
+    "color": "#a87b00"
+   }
+  ]
+ },
+ "Photoshop": {
+  "Lengkap": [
+   {
+    "label": "Brush",
+    "keys": "b",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Eraser",
+    "keys": "e",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Eyedropper",
+    "keys": "i",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Tukar warna",
+    "keys": "x",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Warna default",
+    "keys": "d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Tangan",
+    "keys": "h",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Layer baru",
+    "keys": "ctrl+shift+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Healing",
+    "keys": "j",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Clone stamp",
+    "keys": "s",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Dodge",
+    "keys": "o",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Lasso",
+    "keys": "l",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Duplikat layer",
+    "keys": "ctrl+j",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Transform",
+    "keys": "ctrl+t",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Invert",
+    "keys": "ctrl+i",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Pas layar",
+    "keys": "ctrl+0",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Baru",
+    "keys": "ctrl+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Buka",
+    "keys": "ctrl+o",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Simpan sebagai",
+    "keys": "ctrl+shift+s",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Tutup",
+    "keys": "ctrl+w",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Keluar",
+    "keys": "ctrl+q",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Export as",
+    "keys": "ctrl+alt+shift+w",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Save for web",
+    "keys": "ctrl+alt+shift+s",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Print",
+    "keys": "ctrl+p",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Move",
+    "keys": "v",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Marquee",
+    "keys": "m",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Object select",
+    "keys": "w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Crop",
+    "keys": "c",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Frame",
+    "keys": "k",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "History brush",
+    "keys": "y",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Gradient",
+    "keys": "g",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Pen",
+    "keys": "p",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Teks",
+    "keys": "t",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Path select",
+    "keys": "a",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Bentuk",
+    "keys": "u",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Rotate view",
+    "keys": "r",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Zoom tool",
+    "keys": "z",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Quick mask",
+    "keys": "q",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Mode layar",
+    "keys": "f",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Group",
+    "keys": "ctrl+g",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Ungroup",
+    "keys": "ctrl+shift+g",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Merge down",
+    "keys": "ctrl+e",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Merge visible",
+    "keys": "ctrl+shift+e",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Stamp visible",
+    "keys": "ctrl+alt+shift+e",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Clipping mask",
+    "keys": "ctrl+alt+g",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Naik",
+    "keys": "ctrl+]",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Turun",
+    "keys": "ctrl+[",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Potong",
+    "keys": "ctrl+x",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Salin",
+    "keys": "ctrl+c",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Tempel",
+    "keys": "ctrl+v",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Deselect",
+    "keys": "ctrl+d",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Balik seleksi",
+    "keys": "ctrl+shift+i",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Feather",
+    "keys": "shift+f6",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Isi",
+    "keys": "shift+f5",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Isi foreground",
+    "keys": "alt+backspace",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Isi background",
+    "keys": "ctrl+backspace",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Levels",
+    "keys": "ctrl+l",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Curves",
+    "keys": "ctrl+m",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Hue saturation",
+    "keys": "ctrl+u",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Color balance",
+    "keys": "ctrl+b",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Desaturate",
+    "keys": "ctrl+shift+u",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Liquify",
+    "keys": "ctrl+shift+x",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Zoom +",
+    "keys": "ctrl+=",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Zoom -",
+    "keys": "ctrl+-",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Ukuran 100%",
+    "keys": "ctrl+1",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Ruler",
+    "keys": "ctrl+r",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Guides",
+    "keys": "ctrl+;",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Brush kecil",
+    "keys": "[",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Brush besar",
+    "keys": "]",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Last filter",
+    "keys": "ctrl+alt+f",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Free transform ulang",
+    "keys": "ctrl+shift+t",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Image size",
+    "keys": "ctrl+alt+i",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Canvas size",
+    "keys": "ctrl+alt+c",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Auto tone",
+    "keys": "ctrl+shift+l",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Auto contrast",
+    "keys": "ctrl+alt+shift+l",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Auto color",
+    "keys": "ctrl+shift+b",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Black white",
+    "keys": "ctrl+alt+shift+b",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Layer via cut",
+    "keys": "ctrl+shift+j",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Sembunyikan layer",
+    "keys": "ctrl+,",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Preferences",
+    "keys": "ctrl+k",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Opacity 50%",
+    "keys": "5",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Opacity 100%",
+    "keys": "0",
+    "color": "#0f8a8a"
+   }
+  ],
+  "Menggambar": [
+   {
+    "label": "Brush",
+    "keys": "b",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Eraser",
+    "keys": "e",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Eyedropper",
+    "keys": "i",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tukar warna",
+    "keys": "x",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Warna default",
+    "keys": "d",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Tangan",
+    "keys": "h",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Layer baru",
+    "keys": "ctrl+shift+n",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#e5484d"
+   }
+  ],
+  "Retouch": [
+   {
+    "label": "Healing",
+    "keys": "j",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Clone stamp",
+    "keys": "s",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Dodge",
+    "keys": "o",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Lasso",
+    "keys": "l",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Duplikat layer",
+    "keys": "ctrl+j",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Transform",
+    "keys": "ctrl+t",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Invert",
+    "keys": "ctrl+i",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Pas layar",
+    "keys": "ctrl+0",
+    "color": "#e5484d"
+   }
+  ],
+  "File": [
+   {
+    "label": "Baru",
+    "keys": "ctrl+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Buka",
+    "keys": "ctrl+o",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Simpan sebagai",
+    "keys": "ctrl+shift+s",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Tutup",
+    "keys": "ctrl+w",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Keluar",
+    "keys": "ctrl+q",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Export as",
+    "keys": "ctrl+alt+shift+w",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Save for web",
+    "keys": "ctrl+alt+shift+s",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Print",
+    "keys": "ctrl+p",
+    "color": "#e5484d"
+   }
+  ],
+  "Tool": [
+   {
+    "label": "Move",
+    "keys": "v",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Marquee",
+    "keys": "m",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Lasso",
+    "keys": "l",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Object select",
+    "keys": "w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Crop",
+    "keys": "c",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Frame",
+    "keys": "k",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Eyedropper",
+    "keys": "i",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Healing",
+    "keys": "j",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Brush",
+    "keys": "b",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Clone stamp",
+    "keys": "s",
+    "color": "#d9620a"
+   },
+   {
+    "label": "History brush",
+    "keys": "y",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Eraser",
+    "keys": "e",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Gradient",
+    "keys": "g",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Dodge",
+    "keys": "o",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Pen",
+    "keys": "p",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Teks",
+    "keys": "t",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Path select",
+    "keys": "a",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Bentuk",
+    "keys": "u",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Tangan",
+    "keys": "h",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Rotate view",
+    "keys": "r",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Zoom tool",
+    "keys": "z",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Warna default",
+    "keys": "d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Tukar warna",
+    "keys": "x",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Quick mask",
+    "keys": "q",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Mode layar",
+    "keys": "f",
+    "color": "#e5484d"
+   }
+  ],
+  "Layer": [
+   {
+    "label": "Layer baru",
+    "keys": "ctrl+shift+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Duplikat layer",
+    "keys": "ctrl+j",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Group",
+    "keys": "ctrl+g",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Ungroup",
+    "keys": "ctrl+shift+g",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Merge down",
+    "keys": "ctrl+e",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Merge visible",
+    "keys": "ctrl+shift+e",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Stamp visible",
+    "keys": "ctrl+alt+shift+e",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Clipping mask",
+    "keys": "ctrl+alt+g",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Naik",
+    "keys": "ctrl+]",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Turun",
+    "keys": "ctrl+[",
+    "color": "#d9620a"
+   }
+  ],
+  "Edit": [
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Potong",
+    "keys": "ctrl+x",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Salin",
+    "keys": "ctrl+c",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Tempel",
+    "keys": "ctrl+v",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Transform",
+    "keys": "ctrl+t",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Deselect",
+    "keys": "ctrl+d",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Balik seleksi",
+    "keys": "ctrl+shift+i",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Feather",
+    "keys": "shift+f6",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Isi",
+    "keys": "shift+f5",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Isi foreground",
+    "keys": "alt+backspace",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Isi background",
+    "keys": "ctrl+backspace",
+    "color": "#0f8a8a"
+   }
+  ],
+  "Warna": [
+   {
+    "label": "Levels",
+    "keys": "ctrl+l",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Curves",
+    "keys": "ctrl+m",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Hue saturation",
+    "keys": "ctrl+u",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Color balance",
+    "keys": "ctrl+b",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Invert",
+    "keys": "ctrl+i",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Desaturate",
+    "keys": "ctrl+shift+u",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Liquify",
+    "keys": "ctrl+shift+x",
+    "color": "#7c4ddb"
+   }
+  ],
+  "Tampilan": [
+   {
+    "label": "Zoom +",
+    "keys": "ctrl+=",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Zoom -",
+    "keys": "ctrl+-",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Pas layar",
+    "keys": "ctrl+0",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Ukuran 100%",
+    "keys": "ctrl+1",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Ruler",
+    "keys": "ctrl+r",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Guides",
+    "keys": "ctrl+;",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Brush kecil",
+    "keys": "[",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Brush besar",
+    "keys": "]",
+    "color": "#e5484d"
+   }
+  ],
+  "Lanjutan": [
+   {
+    "label": "Last filter",
+    "keys": "ctrl+alt+f",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Free transform ulang",
+    "keys": "ctrl+shift+t",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Image size",
+    "keys": "ctrl+alt+i",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Canvas size",
+    "keys": "ctrl+alt+c",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Auto tone",
+    "keys": "ctrl+shift+l",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Auto contrast",
+    "keys": "ctrl+alt+shift+l",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Auto color",
+    "keys": "ctrl+shift+b",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Black white",
+    "keys": "ctrl+alt+shift+b",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Layer via cut",
+    "keys": "ctrl+shift+j",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Sembunyikan layer",
+    "keys": "ctrl+,",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Preferences",
+    "keys": "ctrl+k",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Opacity 50%",
+    "keys": "5",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Opacity 100%",
+    "keys": "0",
+    "color": "#0f8a8a"
+   }
+  ]
+ },
+ "Affinity": {
+  "Lengkap": [
+   {
+    "label": "Vector Studio",
+    "keys": "f2",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Pixel Studio",
+    "keys": "f3",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Layout Studio",
+    "keys": "f4",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Develop Studio",
+    "keys": "ctrl+shift+a",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Move",
+    "keys": "v",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Node",
+    "keys": "a",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Pen",
+    "keys": "p",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Teks",
+    "keys": "t",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Bentuk",
+    "keys": "u",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Color picker",
+    "keys": "i",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Fill",
+    "keys": "g",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Tangan",
+    "keys": "h",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Brush",
+    "keys": "b",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Eraser",
+    "keys": "e",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Marquee",
+    "keys": "m",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Healing",
+    "keys": "j",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Crop",
+    "keys": "c",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Lasso",
+    "keys": "l",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Clone brush",
+    "keys": "s",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Quick mask",
+    "keys": "q",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Balik seleksi",
+    "keys": "ctrl+shift+i",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Refine seleksi",
+    "keys": "ctrl+alt+r",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Layer pixel baru",
+    "keys": "ctrl+shift+n",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Shape builder",
+    "keys": "s",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Pencil",
+    "keys": "n",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Path brush",
+    "keys": "b",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Corner",
+    "keys": "c",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Jadikan curves",
+    "keys": "ctrl+enter",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Picture frame",
+    "keys": "k",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Halaman berikut",
+    "keys": "ctrl+pagedown",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Halaman sebelum",
+    "keys": "ctrl+pageup",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tambah halaman",
+    "keys": "ctrl+shift+pagedown",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Group",
+    "keys": "ctrl+g",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Ungroup",
+    "keys": "ctrl+shift+g",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Naik",
+    "keys": "ctrl+]",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Turun",
+    "keys": "ctrl+[",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Ke depan",
+    "keys": "ctrl+shift+]",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Ke belakang",
+    "keys": "ctrl+shift+[",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Merge down",
+    "keys": "ctrl+e",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Duplikat",
+    "keys": "ctrl+j",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tempel style",
+    "keys": "ctrl+shift+v",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Deselect",
+    "keys": "ctrl+d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Levels",
+    "keys": "ctrl+l",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Curves",
+    "keys": "ctrl+m",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Tukar warna",
+    "keys": "shift+x",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Baru",
+    "keys": "ctrl+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Buka",
+    "keys": "ctrl+o",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Export",
+    "keys": "ctrl+alt+shift+w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Place",
+    "keys": "ctrl+shift+m",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Zoom +",
+    "keys": "ctrl+=",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Zoom -",
+    "keys": "ctrl+-",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Pas layar",
+    "keys": "ctrl+0",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Ukuran 100%",
+    "keys": "ctrl+1",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Sembunyikan UI",
+    "keys": "tab",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Ruler",
+    "keys": "ctrl+r",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Snapping",
+    "keys": ";",
+    "color": "#7c4ddb"
+   }
+  ],
+  "Studio": [
+   {
+    "label": "Vector Studio",
+    "keys": "f2",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Pixel Studio",
+    "keys": "f3",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Layout Studio",
+    "keys": "f4",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Develop Studio",
+    "keys": "ctrl+shift+a",
+    "color": "#2f8f4e"
+   }
+  ],
+  "Tool": [
+   {
+    "label": "Move",
+    "keys": "v",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Node",
+    "keys": "a",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Pen",
+    "keys": "p",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Teks",
+    "keys": "t",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Bentuk",
+    "keys": "u",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Color picker",
+    "keys": "i",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Fill",
+    "keys": "g",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Tangan",
+    "keys": "h",
+    "color": "#d23c8a"
+   }
+  ],
+  "Pixel": [
+   {
+    "label": "Brush",
+    "keys": "b",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Eraser",
+    "keys": "e",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Marquee",
+    "keys": "m",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Healing",
+    "keys": "j",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Crop",
+    "keys": "c",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Lasso",
+    "keys": "l",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Clone brush",
+    "keys": "s",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Quick mask",
+    "keys": "q",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Balik seleksi",
+    "keys": "ctrl+shift+i",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Refine seleksi",
+    "keys": "ctrl+alt+r",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Layer pixel baru",
+    "keys": "ctrl+shift+n",
+    "color": "#a87b00"
+   }
+  ],
+  "Vector": [
+   {
+    "label": "Shape builder",
+    "keys": "s",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Pencil",
+    "keys": "n",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Path brush",
+    "keys": "b",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Corner",
+    "keys": "c",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Jadikan curves",
+    "keys": "ctrl+enter",
+    "color": "#0f8a8a"
+   }
+  ],
+  "Layout": [
+   {
+    "label": "Picture frame",
+    "keys": "k",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Halaman berikut",
+    "keys": "ctrl+pagedown",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Halaman sebelum",
+    "keys": "ctrl+pageup",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tambah halaman",
+    "keys": "ctrl+shift+pagedown",
+    "color": "#2f8f4e"
+   }
+  ],
+  "Layer": [
+   {
+    "label": "Group",
+    "keys": "ctrl+g",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Ungroup",
+    "keys": "ctrl+shift+g",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Naik",
+    "keys": "ctrl+]",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Turun",
+    "keys": "ctrl+[",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Ke depan",
+    "keys": "ctrl+shift+]",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Ke belakang",
+    "keys": "ctrl+shift+[",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Merge down",
+    "keys": "ctrl+e",
+    "color": "#7c4ddb"
+   }
+  ],
+  "Edit": [
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Redo",
+    "keys": "ctrl+shift+z",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Duplikat",
+    "keys": "ctrl+j",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Tempel style",
+    "keys": "ctrl+shift+v",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Deselect",
+    "keys": "ctrl+d",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Levels",
+    "keys": "ctrl+l",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Curves",
+    "keys": "ctrl+m",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Tukar warna",
+    "keys": "shift+x",
+    "color": "#e5484d"
+   }
+  ],
+  "File": [
+   {
+    "label": "Baru",
+    "keys": "ctrl+n",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Buka",
+    "keys": "ctrl+o",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Export",
+    "keys": "ctrl+alt+shift+w",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Place",
+    "keys": "ctrl+shift+m",
+    "color": "#0f8a8a"
+   }
+  ],
+  "Tampilan": [
+   {
+    "label": "Zoom +",
+    "keys": "ctrl+=",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Zoom -",
+    "keys": "ctrl+-",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Pas layar",
+    "keys": "ctrl+0",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Ukuran 100%",
+    "keys": "ctrl+1",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Sembunyikan UI",
+    "keys": "tab",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Ruler",
+    "keys": "ctrl+r",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Snapping",
+    "keys": ";",
+    "color": "#7c4ddb"
+   }
+  ]
+ },
+ "Umum": {
+  "Dasar": [
+   {
+    "label": "Salin",
+    "keys": "ctrl+c",
+    "color": "#e5484d"
+   },
+   {
+    "label": "Tempel",
+    "keys": "ctrl+v",
+    "color": "#d9620a"
+   },
+   {
+    "label": "Potong",
+    "keys": "ctrl+x",
+    "color": "#a87b00"
+   },
+   {
+    "label": "Undo",
+    "keys": "ctrl+z",
+    "color": "#2f8f4e"
+   },
+   {
+    "label": "Simpan",
+    "keys": "ctrl+s",
+    "color": "#0f8a8a"
+   },
+   {
+    "label": "Pilih semua",
+    "keys": "ctrl+a",
+    "color": "#2f6fed"
+   },
+   {
+    "label": "Ganti jendela",
+    "keys": "alt+tab",
+    "color": "#7c4ddb"
+   },
+   {
+    "label": "Escape",
+    "keys": "esc",
+    "color": "#d23c8a"
+   },
+   {
+    "label": "Enter",
+    "keys": "enter",
+    "color": "#e5484d"
+   }
+  ]
+ }
+}
